@@ -159,14 +159,16 @@ p { margin: 0 0 1em; }
   list-style: none;
   display: flex;
   flex-wrap: wrap;
-  gap: 2px;
+  gap: 4px;
   margin: 0;
   padding: 0;
 }
 
 .site-nav a {
-  display: block;
-  padding: 6px 12px;
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 6px 14px;
   border-radius: 8px;
   color: var(--muted);
   text-decoration: none;
@@ -770,6 +772,12 @@ p { margin: 0 0 1em; }
   gap: 10px;
 }
 
+.card-benefit {
+  color: var(--ink);
+  font-size: 0.95rem;
+  margin: 0 0 14px;
+}
+
 /* Kept for older markup. */
 .card-mark {
   flex: none;
@@ -791,6 +799,10 @@ p { margin: 0 0 1em; }
 
 .card li::marker {
   color: var(--green);
+}
+
+.card li strong {
+  color: var(--navy);
 }
 
 .card-link {
@@ -963,6 +975,7 @@ p { margin: 0 0 1em; }
 }
 
 .download-card {
+  position: relative;
   display: flex;
   flex-direction: column;
   background: var(--surface);
@@ -972,12 +985,46 @@ p { margin: 0 0 1em; }
   box-shadow: var(--shadow-sm);
 }
 
-.download-card h3 {
-  margin-bottom: 4px;
+/* Subtle platform-colour accent, same visual language as .card::before. */
+.download-card::before {
+  content: "";
+  position: absolute;
+  top: -1px;
+  left: 24px;
+  right: 24px;
+  height: 3px;
+  border-radius: 0 0 3px 3px;
 }
 
-.download-card .price-note {
-  margin-bottom: 0;
+.download-card-android::before {
+  background: linear-gradient(90deg, var(--green), var(--leaf));
+}
+
+.download-card-windows::before {
+  background: linear-gradient(90deg, var(--sky), var(--blue));
+}
+
+.download-card-android .card-icon {
+  background: linear-gradient(135deg, #18b47a, var(--green));
+  box-shadow: 0 6px 14px -6px rgba(11, 138, 95, 0.7);
+}
+
+.download-card-windows .card-icon {
+  background: linear-gradient(135deg, var(--sky), var(--blue));
+  box-shadow: 0 6px 14px -6px rgba(31, 111, 209, 0.7);
+}
+
+.download-card h3 {
+  margin-bottom: 8px;
+}
+
+.download-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 4px;
+  padding: 0;
+  list-style: none;
 }
 
 .download-card .button-row {
@@ -986,6 +1033,15 @@ p { margin: 0 0 1em; }
 
 .download-card .purchase-status-note {
   margin-top: 12px;
+}
+
+.download-warning {
+  margin-top: 16px;
+  margin-bottom: 0;
+}
+
+.download-warning p {
+  font-size: 0.88rem;
 }
 
 /* Pricing */
@@ -1100,6 +1156,17 @@ p { margin: 0 0 1em; }
 
 .price-card li + li {
   margin-top: 8px;
+}
+
+/* Highlights the features exclusive to LineSafe Full, so the upgrade from
+   Demo is scannable without reading every line. */
+.price-card li.is-full-only {
+  color: var(--navy);
+  font-weight: 700;
+}
+
+.price-card li.is-full-only::before {
+  background: linear-gradient(135deg, #cdeedd, #bfe9da);
 }
 
 .price-note {
