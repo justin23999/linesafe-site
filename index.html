@@ -322,6 +322,7 @@
           <article class="card">
             <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 3h8"/><path d="M12 3v4"/><path d="M7 21l5-14 5 14"/><path d="M9 15h6"/></svg></span>
             <h3>Survey workflow</h3>
+            <p class="card-benefit">Record field readings and let LineSafe reduce BS / IS / FS to HI and RL automatically.</p>
             <ul>
               <li>Survey data entry and editing</li>
               <li>Chainage-based records</li>
@@ -337,6 +338,7 @@
           <article class="card">
             <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 17l5-6 4 3 5-7 4 4"/><path d="M3 21h18"/></svg></span>
             <h3>Longitudinal profile</h3>
+            <p class="card-benefit">Turn reduced levels into a Ground and Pipe Crown profile you can shape, annotate and hand off.</p>
             <ul>
               <li>Ground profile</li>
               <li>Pipe Crown profile</li>
@@ -351,6 +353,7 @@
           <article class="card">
             <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 9h18v5H3z"/><path d="M9.5 14v7h5v-7"/><path d="M7 9v5"/><path d="M17 9v5"/></svg></span>
             <h3>Engineering objects</h3>
+            <p class="card-benefit">Mark obstacles, fittings and bends on the profile so the drawing matches what's actually in the ground.</p>
             <ul>
               <li>Obstacles</li>
               <li>Pipe fittings</li>
@@ -365,6 +368,7 @@
           <article class="card">
             <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span>
             <h3>Project management</h3>
+            <p class="card-benefit">Keep every survey, calculation and profile together in one project you can reopen anytime.</p>
             <ul>
               <li>Save projects</li>
               <li>Reopen projects</li>
@@ -376,6 +380,7 @@
           <article class="card">
             <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4v13"/><path d="M3 13l4 4 4-4"/><path d="M17 20V7"/><path d="M13 11l4-4 4 4"/></svg></span>
             <h3>Import and export</h3>
+            <p class="card-benefit">Bring data in from Excel, then export a client-ready Excel, PDF or AutoCAD DXF deliverable.</p>
             <ul>
               <li>Excel import (Demo &amp; Full)</li>
               <li>Excel export (LineSafe Full)</li>
@@ -388,9 +393,10 @@
           <article class="card">
             <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="14" height="10" rx="1.5"/><path d="M6 18h6"/><path d="M9 14v4"/><rect x="17" y="8" width="5" height="12" rx="1.2"/></svg></span>
             <h3>Platforms</h3>
+            <p class="card-benefit">Work the way the job actually happens: capture in the field, finish at the desk.</p>
             <ul>
-              <li>Android</li>
-              <li>Windows desktop</li>
+              <li><strong>Android</strong> — enter chainage, Known RL and BS / IS / FS readings on site, on the phone or tablet you already carry.</li>
+              <li><strong>Windows desktop</strong> — review calculations, shape the profile and prepare Excel, PDF or DXF exports on a larger screen.</li>
             </ul>
           </article>
         </div>
@@ -447,24 +453,34 @@
         </div>
 
         <div class="download-grid">
-          <article class="download-card">
+          <article class="download-card download-card-android">
             <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M10.5 18.5h3"/></svg></span>
             <h3>Android</h3>
-            <p class="price-note">Version 1.2.1 &middot; APK for direct installation</p>
+            <ul class="download-meta">
+              <li class="chip">Version 1.2.1</li>
+              <li class="chip">APK</li>
+              <li class="chip">Direct install</li>
+            </ul>
             <div class="button-row">
               <a class="button button-primary button-block" href="https://github.com/justin23999/linesafe-site/releases/download/app-v1.2.1/LineSafe-1.2.1-Android.apk">Download for Android</a>
             </div>
             <p class="purchase-status-note">Android may ask you to allow installation from your browser or file manager.</p>
           </article>
 
-          <article class="download-card">
+          <article class="download-card download-card-windows">
             <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="13" rx="1.5"/><path d="M8 21h8"/><path d="M12 17v4"/></svg></span>
             <h3>Windows</h3>
-            <p class="price-note">Version 1.2.1 &middot; Windows desktop installer</p>
+            <ul class="download-meta">
+              <li class="chip">Version 1.2.1</li>
+              <li class="chip">EXE</li>
+              <li class="chip">Desktop installer</li>
+            </ul>
             <div class="button-row">
               <a class="button button-primary button-block" href="https://github.com/justin23999/linesafe-site/releases/download/app-v1.2.1/LineSafe-Setup-1.2.1.exe">Download for Windows</a>
             </div>
-            <p class="purchase-status-note">The Windows installer is currently not code-signed. Windows SmartScreen may show &ldquo;Windows protected your PC&rdquo; or &ldquo;Unknown publisher&rdquo;. If you downloaded it from this official LineSafe release, choose More info &rarr; Run anyway.</p>
+            <div class="warning download-warning">
+              <p>The Windows installer isn't code-signed yet, so Windows SmartScreen may flag it as from an unrecognised publisher. That's expected for independently distributed software and on its own isn't a sign the file has been altered. Only install it if you downloaded it from this official page, and consider checking it against the SHA-256 checksum on the release page below before you run it.</p>
+            </div>
           </article>
         </div>
 
@@ -506,10 +522,10 @@
             <p class="price">$49 <span class="price-period">one-time</span></p>
             <ul>
               <li>Everything in Demo</li>
-              <li>Unlimited longitudinal profiles</li>
-              <li>Excel export</li>
-              <li>PDF export</li>
-              <li>AutoCAD DXF export</li>
+              <li class="is-full-only">Unlimited longitudinal profiles</li>
+              <li class="is-full-only">Excel export</li>
+              <li class="is-full-only">PDF export</li>
+              <li class="is-full-only">AutoCAD DXF export</li>
               <li>Valid for LineSafe 1.x</li>
             </ul>
             <p class="price-note">One-time payment. No subscription.</p>
